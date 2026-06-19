@@ -1,0 +1,46 @@
+.container {
+  height: 500px;
+  width: 100%;
+  background-color: rgb(161, 161, 179);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+}
+
+.container form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  height: 40px;
+  border-radius: 20px;
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 10px;
+  outline: none;
+
+}
+
+button {
+  height: 40px;
+  margin-left: 100px;
+  border: none;
+  border-radius: 20px;
+  padding: 5px;
+  font-weight: bold;
+  background-color: rgb(55, 55, 185);
+  color: white;
+  cursor: pointer;
+}
+
+p {
+  color: white;
+  margin-top: 10px;
+}

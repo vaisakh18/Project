@@ -1,0 +1,21 @@
+.nav {
+  height: 50px;
+  width: 100%;
+  background-color: rgb(75, 75, 222);
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.leftSection {
+  display: flex;
+  gap: 20px;
+  margin-right: 20px;
+  color: white;
+}
+
+.leftSection a {
+  color: white;
+  text-decoration: none;
+}

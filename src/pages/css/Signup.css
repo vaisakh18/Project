@@ -1,0 +1,28 @@
+.container {
+  height: 500px;
+  width: 500px;
+  background-color: rgb(55, 55, 185);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+  padding: 10px;
+  gap: 10px;
+}
+input {
+  height: 30px;
+  border-radius: 20px;
+  width: 90%;
+  border: none;
+  padding: 10px;
+}
+
+button {
+  height: 30px;
+  width: 100px;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  font-weight: bold;
+}
